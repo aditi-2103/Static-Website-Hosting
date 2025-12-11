@@ -135,9 +135,6 @@ aws s3 cp ./website s3://aditi-static-website-bucket --recursive
 
 8️⃣ Access Your Website
 
-http://aditi-static-website-bucket.s3-website-<region>.amazonaws.com
-
-
 📚 Learning Outcomes:
 
 * Hosting static content using AWS S3
